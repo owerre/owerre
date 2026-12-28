@@ -6,8 +6,6 @@
 
 AI-assisted interview rounds, courses and 685+ practice problems, on the [web](https://codebaobab.com) and [Android](https://play.google.com/store/apps/details?id=com.codebaobab.app). Python and three SQL databases run right in the browser.
 
-`TypeScript` `React` `React Native` `Cloudflare Workers` `Supabase` `Pyodide` `DuckDB`
-
 <picture><source media="(prefers-color-scheme: dark)" srcset="./img/verledge-dark.png"><img src="./img/verledge-light.png" alt="Verledge: from first file to final decision" width="100%"></picture>
 
 Reads the file, flags conflicts and gaps, and drafts the letters. Every statement cites its page, and people make the decisions. In development.
