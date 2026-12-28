@@ -4,7 +4,7 @@
 
 <a href="https://codebaobab.com/griot"><picture><source media="(prefers-color-scheme: dark)" srcset="./img/codebaobab-dark.png"><img src="./img/codebaobab-light.png" alt="CodeBaobab: practice the interview where AI is allowed" width="100%"></picture></a>
 
-AI-assisted interview rounds, courses and 685+ practice problems, on the [web](https://codebaobab.com) and [Android](https://play.google.com/store/apps/details?id=com.codebaobab.app). Python and three SQL databases run right in the browser.
+AI-assisted interview rounds, courses and 685+ practice problems, on the [web](https://codebaobab.com), [Android](https://play.google.com/store/apps/details?id=com.codebaobab.app) and [GitHub](https://github.com/codebaobab-hq). Python and three SQL databases run right in the browser.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./img/verledge-dark.png"><img src="./img/verledge-light.png" alt="Verledge: from first file to final decision" width="100%"></picture>
 
