@@ -17,15 +17,15 @@ Reads the file, flags conflicts and gaps, and drafts the letters. Every statemen
 <p>
 <a href="https://codebaobab.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./img/se-dark.png"><img src="./img/se-light.png" alt="Software engineering: web, mobile and AI products" width="49%"></picture></a>
 <a href="https://codebaobab.com/blog/data-engineering-interview-sql-fan-out-scd2-and-idempotent-pipelines"><picture><source media="(prefers-color-scheme: dark)" srcset="./img/de-dark.png"><img src="./img/de-light.png" alt="Data engineering: SQL, modelling and pipelines" width="49%"></picture></a>
-<a href="https://github.com/Owerre/anomaly-detection"><picture><source media="(prefers-color-scheme: dark)" srcset="./img/ml-dark.png"><img src="./img/ml-light.png" alt="Machine learning: detection, retrieval, LLM evaluation" width="49%"></picture></a>
-<a href="https://github.com/Owerre/ab-testing"><picture><source media="(prefers-color-scheme: dark)" srcset="./img/ds-dark.png"><img src="./img/ds-light.png" alt="Data science: A/B tests, forecasting, simulation" width="49%"></picture></a>
+<a href="https://github.com/owerre/anomaly-detection"><picture><source media="(prefers-color-scheme: dark)" srcset="./img/ml-dark.png"><img src="./img/ml-light.png" alt="Machine learning: detection, retrieval, LLM evaluation" width="49%"></picture></a>
+<a href="https://github.com/owerre/ab-testing"><picture><source media="(prefers-color-scheme: dark)" srcset="./img/ds-dark.png"><img src="./img/ds-light.png" alt="Data science: A/B tests, forecasting, simulation" width="49%"></picture></a>
 </p>
 
 ## Free guides and tools
 
-- [AI-Assisted Interview Handbook](https://github.com/Owerre/ai-assisted-interview-handbook): coding interviews where AI is allowed, with exercises
-- [Browser Code Runner](https://github.com/Owerre/browser-code-runner): Python and SQL in the browser, with a [live demo](https://owerre.github.io/browser-code-runner/)
-- [ML and LLM Interview Questions](https://github.com/Owerre/ml-llm-interview-questions): 36 questions with short answers
+- [AI-Assisted Interview Handbook](https://github.com/owerre/ai-assisted-interview-handbook): coding interviews where AI is allowed, with exercises
+- [Browser Code Runner](https://github.com/owerre/browser-code-runner): Python and SQL in the browser, with a [live demo](https://owerre.github.io/browser-code-runner/)
+- [ML and LLM Interview Questions](https://github.com/owerre/ml-llm-interview-questions): 36 questions with short answers
 
 ## Writing
 
