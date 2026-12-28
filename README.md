@@ -1,6 +1,6 @@
 # Hi, I'm Solomon
 
-✨ AI & Software Engineer · 🚀 Building [CodeBaobab](https://codebaobab.com) and Verledge · Data Science, ML and Data Engineering · Ph.D. in Theoretical Physics · 50+ [papers](https://scholar.google.ca/citations?user=ZcQiAIMAAAAJ)
+✨ AI & Software Engineer · 🚀 Building [CodeBaobab](https://codebaobab.com) and Verledge · Data Science, ML and Data Engineering · Ph.D. in Theoretical Physics](https://scholar.google.ca/citations?user=ZcQiAIMAAAAJ)
 
 <a href="https://codebaobab.com/griot"><picture><source media="(prefers-color-scheme: dark)" srcset="./img/codebaobab-dark.png"><img src="./img/codebaobab-light.png" alt="CodeBaobab: practice the interview where AI is allowed" width="100%"></picture></a>
 
