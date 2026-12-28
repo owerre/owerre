@@ -40,4 +40,4 @@ Reads the file, flags conflicts and gaps, and drafts the letters. Every statemen
 
 ## Contact
 
-[support@codebaobab.com](mailto:support@codebaobab.com) · [LinkedIn](https://www.linkedin.com/in/solomon-akaraka-owerre-73058b90)
+[support@codebaobab.com](mailto:support@codebaobab.com) · [LinkedIn](https://www.linkedin.com/in/sowerre)
