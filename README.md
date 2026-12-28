@@ -23,9 +23,13 @@ Reads the file, flags conflicts and gaps, and drafts the letters. Every statemen
 
 ## Free guides and tools
 
-- [AI-Assisted Interview Handbook](https://github.com/owerre/ai-assisted-interview-handbook): coding interviews where AI is allowed, with exercises
+- [Find the Bug](https://github.com/codebaobab-hq/find-the-bug): ten small pull requests that pass their tests and are still wrong
+- [AI-Assisted Interview Handbook](https://github.com/codebaobab-hq/ai-assisted-interview-handbook): coding interviews where AI is allowed, with exercises
+- [SQL Interview Questions](https://github.com/codebaobab-hq/sql-interview-questions): 24 questions on one small database
+- [ML and LLM Interview Questions](https://github.com/codebaobab-hq/ml-llm-interview-questions): 36 questions with short answers
+- [AI System Design Notes](https://github.com/codebaobab-hq/ai-system-design-notes): six short designs with rough numbers
+- [AI Engineering Reading List](https://github.com/codebaobab-hq/ai-engineering-reading-list): 43 papers, posts and projects
 - [Browser Code Runner](https://github.com/owerre/browser-code-runner): Python and SQL in the browser, with a [live demo](https://owerre.github.io/browser-code-runner/)
-- [ML and LLM Interview Questions](https://github.com/owerre/ml-llm-interview-questions): 36 questions with short answers
 
 ## Writing
 
